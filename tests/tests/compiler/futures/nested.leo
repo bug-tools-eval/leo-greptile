@@ -35,7 +35,7 @@ program test.aleo {
         let (y2,f2): (test_dep.aleo/yeets, Future) = test_dep.aleo/main_dep(1u32);
         let val:u32 = f.0;
         let f3: Future = finalize_main(f, f2, 1u32);
-        let total: u32 = f.0 + f2.0;
+        let total: u32 = f.0 + f2.0 + 1u32;
         return (total + val + f.0*2u32, f3);
     }
 
