@@ -15,12 +15,6 @@ program test.aleo {
         increment(account, receiver, amount);
     }
     
-    transition public_adder(public a: u8, public b: u8) {
-        async finalize(a, b);
-    } finalize public_adder(a: u8, b: u8) -> public u8 {
-        return a + b;
-    }
-    
     transition finalize_no_params() {
         async finalize();
     }
