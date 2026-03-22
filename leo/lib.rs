@@ -15,12 +15,7 @@
 // along with the Leo library. If not, see <https://www.gnu.org/licenses/>.
 
 #![forbid(unsafe_code)]
+#![allow(clippy::module_inception)]
 #![doc = include_str!("../README.md")]
 
-pub mod commands;
-pub mod context;
-pub mod logger;
-pub mod updater;
-
-#[cfg(test)]
-mod tests;
+pub mod cli;
